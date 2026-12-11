@@ -1,0 +1,257 @@
+{
+  "Users": [
+    {
+      "Id": 1,
+      "Username": "admin",
+      "Password": "admin",
+      "Role": "Organizer"
+    },
+    {
+      "Id": 2,
+      "Username": "client",
+      "Password": "client",
+      "Role": "Client"
+    }
+  ],
+  "Events": [
+    {
+      "Id": 1,
+      "Title": "Rock Night @ Casa de Cultura",
+      "Category": "Concert",
+      "Date": "2026-02-15T20:00:00",
+      "Location": "Brad",
+      "Description": "Concert rock cu trupe locale si invitati. Intrarea pe baza de bilet.",
+      "Capacity": 200,
+      "Status": "Programat",
+      "TicketTypes": [
+        {
+          "Id": 1,
+          "Name": "Standard",
+          "Price": 50.0,
+          "Capacity": 150,
+          "Sold": 2
+        },
+        {
+          "Id": 2,
+          "Name": "VIP",
+          "Price": 120.0,
+          "Capacity": 50,
+          "Sold": 1
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Title": "Workshop: Espresso Basics",
+      "Category": "Workshop",
+      "Date": "2026-01-25T10:00:00",
+      "Location": "Deva",
+      "Description": "Workshop practic: macinare, extractie, lapte si latte art (nivel incepator).",
+      "Capacity": 30,
+      "Status": "Modificat",
+      "TicketTypes": [
+        {
+          "Id": 3,
+          "Name": "Participant",
+          "Price": 80.0,
+          "Capacity": 25,
+          "Sold": 3
+        },
+        {
+          "Id": 4,
+          "Name": "Student",
+          "Price": 50.0,
+          "Capacity": 5,
+          "Sold": 1
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Title": "Winter Charity Run",
+      "Category": "Sport",
+      "Date": "2025-12-20T09:00:00",
+      "Location": "Orastie",
+      "Description": "Alergare caritabila pe traseu urban, fondurile merg catre o cauza locala.",
+      "Capacity": 300,
+      "Status": "Programat",
+      "TicketTypes": [
+        {
+          "Id": 5,
+          "Name": "Runner",
+          "Price": 40.0,
+          "Capacity": 250,
+          "Sold": 4
+        },
+        {
+          "Id": 6,
+          "Name": "Supporter",
+          "Price": 20.0,
+          "Capacity": 50,
+          "Sold": 1
+        }
+      ]
+    },
+    {
+      "Id": 4,
+      "Title": "Tech Meetup #1",
+      "Category": "Meetup",
+      "Date": "2026-03-05T18:30:00",
+      "Location": "Hunedoara",
+      "Description": "Intalnire de comunitate (web/IoT). Eveniment anulat din motive logistice.",
+      "Capacity": 80,
+      "Status": "Anulat",
+      "TicketTypes": [
+        {
+          "Id": 7,
+          "Name": "General",
+          "Price": 0.0,
+          "Capacity": 80,
+          "Sold": 0
+        }
+      ]
+    },
+    {
+      "Id": 5,
+      "Title": "Movie Night: Classic Cinema",
+      "Category": "Cultura",
+      "Date": "2026-01-05T19:00:00",
+      "Location": "Brad",
+      "Description": "Proiectie film clasic + discutie. Biletele sunt limitate.",
+      "Capacity": 80,
+      "Status": "Programat",
+      "TicketTypes": [
+        {
+          "Id": 8,
+          "Name": "General",
+          "Price": 25.0,
+          "Capacity": 60,
+          "Sold": 2
+        },
+        {
+          "Id": 9,
+          "Name": "Couple (2 persoane)",
+          "Price": 45.0,
+          "Capacity": 20,
+          "Sold": 1
+        }
+      ]
+    }
+  ],
+  "Purchases": [
+    {
+      "Id": 1,
+      "ClientId": 2,
+      "EventId": 1,
+      "TicketTypeId": 1,
+      "Quantity": 2,
+      "PurchasedAt": "2026-01-08T12:10:00",
+      "Status": "Activ",
+      "CancelledAt": null
+    },
+    {
+      "Id": 2,
+      "ClientId": 2,
+      "EventId": 1,
+      "TicketTypeId": 2,
+      "Quantity": 1,
+      "PurchasedAt": "2026-01-08T12:12:00",
+      "Status": "Activ",
+      "CancelledAt": null
+    },
+    {
+      "Id": 3,
+      "ClientId": 2,
+      "EventId": 1,
+      "TicketTypeId": 1,
+      "Quantity": 3,
+      "PurchasedAt": "2026-01-09T18:05:00",
+      "Status": "Anulat",
+      "CancelledAt": "2026-01-09T18:20:00"
+    },
+    {
+      "Id": 4,
+      "ClientId": 2,
+      "EventId": 2,
+      "TicketTypeId": 3,
+      "Quantity": 1,
+      "PurchasedAt": "2026-01-07T09:00:00",
+      "Status": "Activ",
+      "CancelledAt": null
+    },
+    {
+      "Id": 5,
+      "ClientId": 2,
+      "EventId": 2,
+      "TicketTypeId": 4,
+      "Quantity": 1,
+      "PurchasedAt": "2026-01-07T09:02:00",
+      "Status": "Activ",
+      "CancelledAt": null
+    },
+    {
+      "Id": 6,
+      "ClientId": 2,
+      "EventId": 2,
+      "TicketTypeId": 3,
+      "Quantity": 2,
+      "PurchasedAt": "2026-01-09T11:30:00",
+      "Status": "Activ",
+      "CancelledAt": null
+    },
+    {
+      "Id": 7,
+      "ClientId": 2,
+      "EventId": 3,
+      "TicketTypeId": 5,
+      "Quantity": 4,
+      "PurchasedAt": "2025-12-10T14:00:00",
+      "Status": "Activ",
+      "CancelledAt": null
+    },
+    {
+      "Id": 8,
+      "ClientId": 2,
+      "EventId": 3,
+      "TicketTypeId": 6,
+      "Quantity": 1,
+      "PurchasedAt": "2025-12-12T16:30:00",
+      "Status": "Activ",
+      "CancelledAt": null
+    },
+    {
+      "Id": 9,
+      "ClientId": 2,
+      "EventId": 4,
+      "TicketTypeId": 7,
+      "Quantity": 1,
+      "PurchasedAt": "2026-01-06T13:00:00",
+      "Status": "Anulat",
+      "CancelledAt": "2026-01-06T13:10:00"
+    },
+    {
+      "Id": 10,
+      "ClientId": 2,
+      "EventId": 5,
+      "TicketTypeId": 8,
+      "Quantity": 2,
+      "PurchasedAt": "2025-12-30T19:40:00",
+      "Status": "Activ",
+      "CancelledAt": null
+    },
+    {
+      "Id": 11,
+      "ClientId": 2,
+      "EventId": 5,
+      "TicketTypeId": 9,
+      "Quantity": 1,
+      "PurchasedAt": "2026-01-02T10:00:00",
+      "Status": "Activ",
+      "CancelledAt": null
+    }
+  ],
+  "NextUserId": 3,
+  "NextEventId": 6,
+  "NextPurchaseId": 12,
+  "NextTicketTypeId": 10
+}
